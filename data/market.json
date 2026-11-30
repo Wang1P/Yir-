@@ -1,91 +1,111 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "tradingDate": "2026-11-30",
-  "generatedAt": "2026-11-30T04:27:18.505Z",
+  "generatedAt": "2026-11-30T21:26:31.840Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-11-30",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 2300,
+  "breadthCounted": 3700,
   "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3655.31,
-      "change": 48.82,
-      "changePct": 1.35
+      "price": 3674.49,
+      "change": 68,
+      "changePct": 1.89
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 11067,
-      "change": 252.98,
-      "changePct": 2.34
+      "price": 11153.74,
+      "change": 339.72,
+      "changePct": 3.14
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2511.72,
-      "change": 67.76,
-      "changePct": 2.77
+      "price": 2542.18,
+      "change": 98.22,
+      "changePct": 4.02
     }
   ],
   "total": 5931,
-  "up": 2300,
+  "up": 3700,
   "down": 0,
   "flat": 0,
-  "netInflow": 34381852937,
-  "netInflowCount": 2300,
+  "netInflow": 54424679690,
+  "netInflowCount": 3700,
   "netInflowComplete": true,
-  "limitUpCount": 157,
+  "limitUpCount": 226,
   "downLimitCount": 0,
-  "topSector": "汽车零部",
-  "topSectorCount": 17,
+  "topSector": "通用设备",
+  "topSectorCount": 22,
   "sectorLimitUps": [
     {
-      "sector": "汽车零部",
-      "count": 17
+      "sector": "通用设备",
+      "count": 22
     },
     {
-      "sector": "通用设备",
-      "count": 16
+      "sector": "汽车零部",
+      "count": 21
+    },
+    {
+      "sector": "半导体",
+      "count": 14
     },
     {
       "sector": "IT服务Ⅱ",
       "count": 12
     },
     {
-      "sector": "半导体",
-      "count": 10
-    },
-    {
-      "sector": "软件开发",
-      "count": 7
-    },
-    {
       "sector": "自动化设",
-      "count": 7
-    },
-    {
-      "sector": "计算机设",
-      "count": 6
+      "count": 11
     },
     {
       "sector": "通信设备",
-      "count": 6
+      "count": 11
     },
     {
       "sector": "专用设备",
-      "count": 5
+      "count": 10
+    },
+    {
+      "sector": "计算机设",
+      "count": 9
+    },
+    {
+      "sector": "软件开发",
+      "count": 8
+    },
+    {
+      "sector": "化学制品",
+      "count": 7
+    },
+    {
+      "sector": "元件",
+      "count": 7
     },
     {
       "sector": "消费电子",
-      "count": 5
+      "count": 6
+    },
+    {
+      "sector": "电网设备",
+      "count": 4
+    },
+    {
+      "sector": "军工电子",
+      "count": 4
     },
     {
       "sector": "光学光电",
+      "count": 4
+    },
+    {
+      "sector": "电机Ⅱ",
       "count": 4
     },
     {
@@ -93,15 +113,15 @@
       "count": 3
     },
     {
-      "sector": "化学制品",
+      "sector": "通信服务",
       "count": 3
     },
     {
-      "sector": "元件",
+      "sector": "化学原料",
       "count": 3
     },
     {
-      "sector": "塑料",
+      "sector": "专业工程",
       "count": 3
     },
     {
@@ -109,15 +129,11 @@
       "count": 2
     },
     {
-      "sector": "通信服务",
+      "sector": "其他电子",
       "count": 2
     },
     {
-      "sector": "电网设备",
-      "count": 2
-    },
-    {
-      "sector": "军工电子",
+      "sector": "家电零部",
       "count": 2
     },
     {
@@ -125,7 +141,23 @@
       "count": 2
     },
     {
-      "sector": "电机Ⅱ",
+      "sector": "家居用品",
+      "count": 2
+    },
+    {
+      "sector": "照明设备",
+      "count": 2
+    },
+    {
+      "sector": "物流",
+      "count": 2
+    },
+    {
+      "sector": "电子化学",
+      "count": 2
+    },
+    {
+      "sector": "塑料",
       "count": 2
     },
     {
@@ -137,12 +169,28 @@
       "count": 2
     },
     {
+      "sector": "广告营销",
+      "count": 2
+    },
+    {
+      "sector": "轨交设备",
+      "count": 2
+    },
+    {
       "sector": "农化制品",
       "count": 2
     },
     {
       "sector": "影视院线",
       "count": 2
+    },
+    {
+      "sector": "电力",
+      "count": 2
+    },
+    {
+      "sector": "包装印刷",
+      "count": 1
     },
     {
       "sector": "专业服务",
@@ -153,11 +201,7 @@
       "count": 1
     },
     {
-      "sector": "其他电子",
-      "count": 1
-    },
-    {
-      "sector": "化学原料",
+      "sector": "小金属",
       "count": 1
     },
     {
@@ -165,15 +209,7 @@
       "count": 1
     },
     {
-      "sector": "照明设备",
-      "count": 1
-    },
-    {
       "sector": "装修建材",
-      "count": 1
-    },
-    {
-      "sector": "物流",
       "count": 1
     },
     {
@@ -181,15 +217,15 @@
       "count": 1
     },
     {
+      "sector": "调味发酵",
+      "count": 1
+    },
+    {
       "sector": "房地产开",
       "count": 1
     },
     {
-      "sector": "电子化学",
-      "count": 1
-    },
-    {
-      "sector": "家电零部",
+      "sector": "出版",
       "count": 1
     },
     {
@@ -209,11 +245,7 @@
       "count": 1
     },
     {
-      "sector": "广告营销",
-      "count": 1
-    },
-    {
-      "sector": "专业工程",
+      "sector": "贸易Ⅱ",
       "count": 1
     },
     {
@@ -233,6 +265,10 @@
       "count": 1
     },
     {
+      "sector": "教育",
+      "count": 1
+    },
+    {
       "sector": "数字媒体",
       "count": 1
     },
@@ -241,19 +277,19 @@
       "count": 1
     },
     {
+      "sector": "种植业",
+      "count": 1
+    },
+    {
       "sector": "食品加工",
       "count": 1
     },
     {
+      "sector": "渔业",
+      "count": 1
+    },
+    {
       "sector": "游戏Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "电力",
-      "count": 1
-    },
-    {
-      "sector": "轨交设备",
       "count": 1
     },
     {
@@ -321,6 +357,13 @@
       "boards": 3,
       "sector": "电网设备",
       "changePct": 10.051546096801758
+    },
+    {
+      "code": "002565",
+      "name": "顺灏股份",
+      "boards": 3,
+      "sector": "包装印刷",
+      "changePct": 10.032362937927246
     },
     {
       "code": "600520",
@@ -398,16 +441,9 @@
       "boards": 2,
       "sector": "化学制药",
       "changePct": 9.990485191345215
-    },
-    {
-      "code": "001306",
-      "name": "夏厦精密",
-      "boards": 2,
-      "sector": "通用设备",
-      "changePct": 10.001980781555176
     }
   ],
   "errors": [
-    "breadth: page 17: 502 Bad Gateway"
+    "breadth: page 38: 502 Bad Gateway"
   ]
 }
