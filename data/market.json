@@ -1,45 +1,45 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "tradingDate": "2026-12-02",
-  "generatedAt": "2026-12-02T05:47:48.698Z",
+  "generatedAt": "2026-12-02T18:24:39.898Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-02",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
-  "breadthComplete": false,
-  "breadthCounted": 5233,
-  "unpriced": 358,
+  "breadthComplete": true,
+  "breadthCounted": 5933,
+  "unpriced": 355,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3673.42,
-      "change": 20.2,
-      "changePct": 0.55
+      "price": 3667.76,
+      "change": 14.54,
+      "changePct": 0.4
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 11080.23,
-      "change": 78.77,
-      "changePct": 0.72
+      "price": 11062.43,
+      "change": 60.97,
+      "changePct": 0.55
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2488.19,
-      "change": 19.1,
-      "changePct": 0.77
+      "price": 2484.3,
+      "change": 15.21,
+      "changePct": 0.62
     }
   ],
   "total": 5933,
-  "up": 3862,
-  "down": 845,
-  "flat": 168,
-  "netInflow": 13550594747,
-  "netInflowCount": 4875,
+  "up": 3803,
+  "down": 1598,
+  "flat": 177,
+  "netInflow": 13455067794,
+  "netInflowCount": 5575,
   "netInflowComplete": false,
-  "limitUpCount": 76,
+  "limitUpCount": 85,
   "downLimitCount": 0,
   "topSector": "IT服务Ⅱ",
   "topSectorCount": 13,
@@ -54,7 +54,15 @@
     },
     {
       "sector": "通信设备",
-      "count": 5
+      "count": 4
+    },
+    {
+      "sector": "通用设备",
+      "count": 4
+    },
+    {
+      "sector": "元件",
+      "count": 4
     },
     {
       "sector": "计算机设",
@@ -65,7 +73,7 @@
       "count": 3
     },
     {
-      "sector": "元件",
+      "sector": "专用设备",
       "count": 3
     },
     {
@@ -81,7 +89,11 @@
       "count": 2
     },
     {
-      "sector": "专用设备",
+      "sector": "其他电子",
+      "count": 2
+    },
+    {
+      "sector": "电网设备",
       "count": 2
     },
     {
@@ -89,11 +101,11 @@
       "count": 2
     },
     {
-      "sector": "通用设备",
+      "sector": "包装印刷",
       "count": 2
     },
     {
-      "sector": "包装印刷",
+      "sector": "物流",
       "count": 2
     },
     {
@@ -121,10 +133,6 @@
       "count": 1
     },
     {
-      "sector": "其他电子",
-      "count": 1
-    },
-    {
       "sector": "光学光电",
       "count": 1
     },
@@ -134,6 +142,10 @@
     },
     {
       "sector": "白酒Ⅱ",
+      "count": 1
+    },
+    {
+      "sector": "轨交设备",
       "count": 1
     },
     {
@@ -157,10 +169,6 @@
       "count": 1
     },
     {
-      "sector": "物流",
-      "count": 1
-    },
-    {
       "sector": "房地产开",
       "count": 1
     },
@@ -181,7 +189,7 @@
       "count": 1
     },
     {
-      "sector": "电网设备",
+      "sector": "厨卫电器",
       "count": 1
     },
     {
@@ -198,6 +206,10 @@
     },
     {
       "sector": "军工电子",
+      "count": 1
+    },
+    {
+      "sector": "半导体",
       "count": 1
     }
   ],
@@ -287,7 +299,5 @@
       "changePct": 9.973285675048828
     }
   ],
-  "errors": [
-    "breadth: page 46: 502 Bad Gateway"
-  ]
+  "errors": []
 }
