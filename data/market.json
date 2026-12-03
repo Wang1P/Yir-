@@ -1,99 +1,91 @@
 {
   "date": "2026-12-03",
-  "tradingDate": "2026-12-02",
-  "generatedAt": "2026-12-02T18:24:39.898Z",
+  "tradingDate": "2026-12-03",
+  "generatedAt": "2026-12-03T10:16:24.315Z",
   "source": "GitHub Actions · 东方财富公开接口",
-  "dataDate": "2026-12-02",
+  "dataDate": "2026-12-03",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
-  "breadthComplete": true,
-  "breadthCounted": 5933,
-  "unpriced": 355,
+  "breadthComplete": false,
+  "breadthCounted": 1800,
+  "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3667.76,
-      "change": 14.54,
-      "changePct": 0.4
+      "price": 3664.02,
+      "change": -3.74,
+      "changePct": -0.1
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 11062.43,
-      "change": 60.97,
-      "changePct": 0.55
+      "price": 11035.2,
+      "change": -27.23,
+      "changePct": -0.25
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2484.3,
-      "change": 15.21,
-      "changePct": 0.62
+      "price": 2464.51,
+      "change": -19.79,
+      "changePct": -0.8
     }
   ],
   "total": 5933,
-  "up": 3803,
-  "down": 1598,
-  "flat": 177,
-  "netInflow": 13455067794,
-  "netInflowCount": 5575,
-  "netInflowComplete": false,
-  "limitUpCount": 85,
+  "up": 1800,
+  "down": 0,
+  "flat": 0,
+  "netInflow": 26494291906,
+  "netInflowCount": 1800,
+  "netInflowComplete": true,
+  "limitUpCount": 88,
   "downLimitCount": 0,
-  "topSector": "IT服务Ⅱ",
-  "topSectorCount": 13,
+  "topSector": "化学制品",
+  "topSectorCount": 22,
   "sectorLimitUps": [
     {
-      "sector": "IT服务Ⅱ",
-      "count": 13
+      "sector": "化学制品",
+      "count": 22
     },
     {
       "sector": "软件开发",
+      "count": 8
+    },
+    {
+      "sector": "化学原料",
+      "count": 8
+    },
+    {
+      "sector": "IT服务Ⅱ",
       "count": 6
     },
     {
       "sector": "通信设备",
-      "count": 4
+      "count": 5
     },
     {
       "sector": "通用设备",
       "count": 4
     },
     {
-      "sector": "元件",
+      "sector": "专用设备",
       "count": 4
+    },
+    {
+      "sector": "农化制品",
+      "count": 3
     },
     {
       "sector": "计算机设",
       "count": 3
     },
     {
-      "sector": "消费电子",
-      "count": 3
-    },
-    {
-      "sector": "专用设备",
-      "count": 3
-    },
-    {
-      "sector": "通信服务",
-      "count": 3
-    },
-    {
-      "sector": "服装家纺",
-      "count": 2
-    },
-    {
-      "sector": "电力",
-      "count": 2
-    },
-    {
       "sector": "其他电子",
       "count": 2
     },
     {
-      "sector": "电网设备",
+      "sector": "光学光电",
       "count": 2
     },
     {
@@ -101,71 +93,11 @@
       "count": 2
     },
     {
-      "sector": "包装印刷",
-      "count": 2
-    },
-    {
-      "sector": "物流",
-      "count": 2
+      "sector": "通信服务",
+      "count": 1
     },
     {
       "sector": "一般零售",
-      "count": 2
-    },
-    {
-      "sector": "燃气Ⅱ",
-      "count": 2
-    },
-    {
-      "sector": "休闲食品",
-      "count": 1
-    },
-    {
-      "sector": "农化制品",
-      "count": 1
-    },
-    {
-      "sector": "环境治理",
-      "count": 1
-    },
-    {
-      "sector": "饮料乳品",
-      "count": 1
-    },
-    {
-      "sector": "光学光电",
-      "count": 1
-    },
-    {
-      "sector": "酒店餐饮",
-      "count": 1
-    },
-    {
-      "sector": "白酒Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "轨交设备",
-      "count": 1
-    },
-    {
-      "sector": "家电零部",
-      "count": 1
-    },
-    {
-      "sector": "农产品加",
-      "count": 1
-    },
-    {
-      "sector": "贸易Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "特钢Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "照明设备",
       "count": 1
     },
     {
@@ -173,31 +105,7 @@
       "count": 1
     },
     {
-      "sector": "铁路公路",
-      "count": 1
-    },
-    {
-      "sector": "黑色家电",
-      "count": 1
-    },
-    {
-      "sector": "游戏Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "化学制品",
-      "count": 1
-    },
-    {
-      "sector": "厨卫电器",
-      "count": 1
-    },
-    {
-      "sector": "医疗器械",
-      "count": 1
-    },
-    {
-      "sector": "汽车零部",
+      "sector": "化学制药",
       "count": 1
     },
     {
@@ -205,7 +113,55 @@
       "count": 1
     },
     {
+      "sector": "家居用品",
+      "count": 1
+    },
+    {
+      "sector": "电池",
+      "count": 1
+    },
+    {
+      "sector": "渔业",
+      "count": 1
+    },
+    {
+      "sector": "照明设备",
+      "count": 1
+    },
+    {
+      "sector": "教育",
+      "count": 1
+    },
+    {
+      "sector": "汽车零部",
+      "count": 1
+    },
+    {
+      "sector": "综合Ⅱ",
+      "count": 1
+    },
+    {
       "sector": "军工电子",
+      "count": 1
+    },
+    {
+      "sector": "其他电源",
+      "count": 1
+    },
+    {
+      "sector": "化学纤维",
+      "count": 1
+    },
+    {
+      "sector": "元件",
+      "count": 1
+    },
+    {
+      "sector": "农产品加",
+      "count": 1
+    },
+    {
+      "sector": "专业工程",
       "count": 1
     },
     {
@@ -215,89 +171,105 @@
   ],
   "consecutiveLimitUps": [
     {
-      "code": "002197",
-      "name": "证通电子",
-      "boards": 6,
-      "sector": "计算机设",
-      "changePct": 10.010649681091309
-    },
-    {
       "code": "000158",
       "name": "常山北明",
-      "boards": 5,
+      "boards": 6,
       "sector": "IT服务Ⅱ",
-      "changePct": 10.010823249816895
-    },
-    {
-      "code": "002261",
-      "name": "拓维信息",
-      "boards": 5,
-      "sector": "软件开发",
-      "changePct": 9.996417045593262
-    },
-    {
-      "code": "002281",
-      "name": "光迅科技",
-      "boards": 4,
-      "sector": "通信设备",
-      "changePct": 9.99620246887207
-    },
-    {
-      "code": "603608",
-      "name": "天创股份",
-      "boards": 4,
-      "sector": "服装家纺",
-      "changePct": 9.994416236877441
-    },
-    {
-      "code": "000716",
-      "name": "黑芝麻",
-      "boards": 3,
-      "sector": "休闲食品",
-      "changePct": 10.082645416259766
+      "changePct": 9.985243797302246
     },
     {
       "code": "000525",
       "name": "红太阳",
-      "boards": 2,
+      "boards": 3,
       "sector": "农化制品",
-      "changePct": 9.978768348693848
+      "changePct": 10.038609504699707
     },
     {
-      "code": "000544",
-      "name": "中原环保",
+      "code": "000062",
+      "name": "深圳华强",
       "boards": 2,
-      "sector": "环境治理",
-      "changePct": 10.013717651367188
+      "sector": "其他电子",
+      "changePct": 9.991568565368652
     },
     {
-      "code": "600130",
-      "name": "波导股份",
+      "code": "000536",
+      "name": "华映科技",
       "boards": 2,
-      "sector": "消费电子",
-      "changePct": 10.1010103225708
+      "sector": "光学光电",
+      "changePct": 10.060976028442383
     },
     {
-      "code": "600505",
-      "name": "西昌电力",
+      "code": "002065",
+      "name": "东华软件",
       "boards": 2,
-      "sector": "电力",
-      "changePct": 9.968521118164062
+      "sector": "IT服务Ⅱ",
+      "changePct": 9.98509693145752
     },
     {
-      "code": "600980",
-      "name": "北矿科技",
+      "code": "002388",
+      "name": "新亚制程",
       "boards": 2,
-      "sector": "专用设备",
-      "changePct": 9.988962173461914
+      "sector": "其他电子",
+      "changePct": 9.964412689208984
     },
     {
-      "code": "603711",
-      "name": "香飘飘",
+      "code": "002642",
+      "name": "荣联科技",
       "boards": 2,
-      "sector": "饮料乳品",
-      "changePct": 9.973285675048828
+      "sector": "IT服务Ⅱ",
+      "changePct": 10.043667793273926
+    },
+    {
+      "code": "002767",
+      "name": "先锋电子",
+      "boards": 2,
+      "sector": "通用设备",
+      "changePct": 9.97990608215332
+    },
+    {
+      "code": "003007",
+      "name": "直真科技",
+      "boards": 2,
+      "sector": "软件开发",
+      "changePct": 10
+    },
+    {
+      "code": "600198",
+      "name": "大唐电信",
+      "boards": 2,
+      "sector": "通信设备",
+      "changePct": 9.969788551330566
+    },
+    {
+      "code": "603206",
+      "name": "嘉环科技",
+      "boards": 2,
+      "sector": "通信服务",
+      "changePct": 10.005955696105957
+    },
+    {
+      "code": "603232",
+      "name": "格尔软件",
+      "boards": 2,
+      "sector": "软件开发",
+      "changePct": 9.993753433227539
+    },
+    {
+      "code": "603583",
+      "name": "捷昌驱动",
+      "boards": 2,
+      "sector": "自动化设",
+      "changePct": 10.017952919006348
+    },
+    {
+      "code": "688030",
+      "name": "山石网科",
+      "boards": 2,
+      "sector": "软件开发",
+      "changePct": 20
     }
   ],
-  "errors": []
+  "errors": [
+    "breadth: page 19: 502 Bad Gateway"
+  ]
 }
