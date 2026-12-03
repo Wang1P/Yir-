@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "tradingDate": "2026-12-03",
-  "generatedAt": "2026-12-03T10:16:24.315Z",
+  "generatedAt": "2026-12-03T22:14:56.585Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-03",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1800,
-  "unpriced": 0,
+  "breadthCounted": 3600,
+  "unpriced": 24,
   "indices": [
     {
       "code": "000001",
@@ -33,12 +33,12 @@
     }
   ],
   "total": 5933,
-  "up": 1800,
+  "up": 3534,
   "down": 0,
-  "flat": 0,
-  "netInflow": 26494291906,
-  "netInflowCount": 1800,
-  "netInflowComplete": true,
+  "flat": 42,
+  "netInflow": 24271496437,
+  "netInflowCount": 3573,
+  "netInflowComplete": false,
   "limitUpCount": 88,
   "downLimitCount": 0,
   "topSector": "化学制品",
@@ -270,6 +270,6 @@
     }
   ],
   "errors": [
-    "breadth: page 19: 502 Bad Gateway"
+    "breadth: page 37: 502 Bad Gateway"
   ]
 }
