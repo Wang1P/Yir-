@@ -1,43 +1,21 @@
 {
   "date": "2026-12-05",
   "tradingDate": "2026-12-04",
-  "generatedAt": "2026-12-04T17:00:55.230Z",
+  "generatedAt": "2026-12-05T04:39:25.192Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-04",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1900,
+  "breadthCounted": 3500,
   "unpriced": 353,
-  "indices": [
-    {
-      "code": "000001",
-      "name": "上证指数",
-      "price": 3618.69,
-      "change": -45.33,
-      "changePct": -1.24
-    },
-    {
-      "code": "399001",
-      "name": "深证成指",
-      "price": 10701.06,
-      "change": -334.14,
-      "changePct": -3.03
-    },
-    {
-      "code": "399006",
-      "name": "创业板指",
-      "price": 2354.09,
-      "change": -110.42,
-      "changePct": -4.48
-    }
-  ],
+  "indices": [],
   "total": 5933,
   "up": 460,
-  "down": 1063,
+  "down": 2663,
   "flat": 24,
-  "netInflow": 7122645415,
-  "netInflowCount": 1545,
+  "netInflow": -11200259742,
+  "netInflowCount": 3145,
   "netInflowComplete": false,
   "limitUpCount": 37,
   "downLimitCount": 0,
@@ -238,6 +216,7 @@
     }
   ],
   "errors": [
-    "breadth: page 20: 502 Bad Gateway"
+    "indices: 502 Bad Gateway",
+    "breadth: page 35: 502 Bad Gateway"
   ]
 }
