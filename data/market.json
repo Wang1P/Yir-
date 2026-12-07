@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "tradingDate": "2026-12-07",
-  "generatedAt": "2026-12-07T04:28:42.310Z",
+  "generatedAt": "2026-12-07T21:54:50.442Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-07",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
-  "breadthComplete": true,
-  "breadthCounted": 5933,
-  "unpriced": 355,
+  "breadthComplete": false,
+  "breadthCounted": 2800,
+  "unpriced": 354,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3601.98,
-      "change": -16.71,
-      "changePct": -0.46
+      "price": 3600.62,
+      "change": -18.07,
+      "changePct": -0.5
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10644.95,
-      "change": -56.11,
-      "changePct": -0.52
+      "price": 10599.24,
+      "change": -101.82,
+      "changePct": -0.95
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2318.08,
-      "change": -36.01,
-      "changePct": -1.53
+      "price": 2301.07,
+      "change": -53.02,
+      "changePct": -2.25
     }
   ],
   "total": 5933,
-  "up": 1746,
-  "down": 3666,
-  "flat": 166,
-  "netInflow": -19536912223,
-  "netInflowCount": 5578,
+  "up": 1556,
+  "down": 754,
+  "flat": 136,
+  "netInflow": 8057005793,
+  "netInflowCount": 2445,
   "netInflowComplete": false,
-  "limitUpCount": 49,
+  "limitUpCount": 51,
   "downLimitCount": 0,
-  "topSector": "通用设备",
+  "topSector": "装修建材",
   "topSectorCount": 4,
   "sectorLimitUps": [
     {
-      "sector": "通用设备",
+      "sector": "装修建材",
       "count": 4
     },
     {
@@ -53,7 +53,11 @@
       "count": 3
     },
     {
-      "sector": "一般零售",
+      "sector": "通用设备",
+      "count": 3
+    },
+    {
+      "sector": "非白酒",
       "count": 3
     },
     {
@@ -65,11 +69,11 @@
       "count": 2
     },
     {
-      "sector": "装修建材",
+      "sector": "家居用品",
       "count": 2
     },
     {
-      "sector": "家居用品",
+      "sector": "其他电子",
       "count": 2
     },
     {
@@ -77,19 +81,11 @@
       "count": 2
     },
     {
-      "sector": "家电零部",
-      "count": 2
-    },
-    {
-      "sector": "非白酒",
-      "count": 2
-    },
-    {
-      "sector": "工业金属",
-      "count": 2
-    },
-    {
       "sector": "造纸",
+      "count": 2
+    },
+    {
+      "sector": "一般零售",
       "count": 2
     },
     {
@@ -109,6 +105,10 @@
       "count": 1
     },
     {
+      "sector": "白酒Ⅱ",
+      "count": 1
+    },
+    {
       "sector": "环境治理",
       "count": 1
     },
@@ -125,11 +125,7 @@
       "count": 1
     },
     {
-      "sector": "其他电子",
-      "count": 1
-    },
-    {
-      "sector": "医疗美容",
+      "sector": "工业金属",
       "count": 1
     },
     {
@@ -138,6 +134,10 @@
     },
     {
       "sector": "动物保健",
+      "count": 1
+    },
+    {
+      "sector": "化学制药",
       "count": 1
     },
     {
@@ -165,6 +165,10 @@
       "count": 1
     },
     {
+      "sector": "家电零部",
+      "count": 1
+    },
+    {
       "sector": "通信设备",
       "count": 1
     },
@@ -174,6 +178,10 @@
     },
     {
       "sector": "化妆品",
+      "count": 1
+    },
+    {
+      "sector": "食品加工",
       "count": 1
     }
   ],
@@ -214,13 +222,6 @@
       "changePct": 9.994086265563965
     },
     {
-      "code": "000417",
-      "name": "合百集团",
-      "boards": 2,
-      "sector": "一般零售",
-      "changePct": 10.032362937927246
-    },
-    {
       "code": "000521",
       "name": "长虹美菱",
       "boards": 2,
@@ -247,7 +248,16 @@
       "boards": 2,
       "sector": "家居用品",
       "changePct": 10.03110408782959
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "boards": 2,
+      "sector": "白酒Ⅱ",
+      "changePct": 10
     }
   ],
-  "errors": []
+  "errors": [
+    "breadth: page 24: 502 Bad Gateway"
+  ]
 }
