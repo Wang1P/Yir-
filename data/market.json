@@ -1,71 +1,63 @@
 {
-  "date": "2026-12-14",
-  "tradingDate": "2026-12-14",
-  "generatedAt": "2026-12-14T10:56:41.555Z",
+  "date": "2026-12-15",
+  "tradingDate": "2026-12-15",
+  "generatedAt": "2026-12-15T05:11:12.822Z",
   "source": "GitHub Actions · 东方财富公开接口",
-  "dataDate": "2026-12-14",
+  "dataDate": "2026-12-15",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1600,
+  "breadthCounted": 0,
   "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3632.59,
-      "change": 3.49,
-      "changePct": 0.1
+      "price": 3636.42,
+      "change": 3.83,
+      "changePct": 0.11
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10748.88,
-      "change": 64.52,
-      "changePct": 0.6
+      "price": 10764.63,
+      "change": 15.75,
+      "changePct": 0.15
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2322.64,
-      "change": 5.68,
-      "changePct": 0.25
+      "price": 2323.05,
+      "change": 0.41,
+      "changePct": 0.02
     }
   ],
-  "total": 5935,
-  "up": 1600,
+  "total": 0,
+  "up": 0,
   "down": 0,
   "flat": 0,
-  "netInflow": 21165759450,
-  "netInflowCount": 1600,
-  "netInflowComplete": true,
-  "limitUpCount": 50,
+  "netInflow": null,
+  "netInflowCount": 0,
+  "netInflowComplete": false,
+  "limitUpCount": 34,
   "downLimitCount": 0,
-  "topSector": "电力",
-  "topSectorCount": 8,
+  "topSector": "电机Ⅱ",
+  "topSectorCount": 4,
   "sectorLimitUps": [
     {
-      "sector": "电力",
-      "count": 8
-    },
-    {
-      "sector": "汽车零部",
+      "sector": "电机Ⅱ",
       "count": 4
     },
     {
-      "sector": "电网设备",
+      "sector": "汽车零部",
       "count": 3
     },
     {
-      "sector": "通用设备",
+      "sector": "半导体",
       "count": 3
     },
     {
-      "sector": "IT服务Ⅱ",
-      "count": 2
-    },
-    {
-      "sector": "环境治理",
+      "sector": "电力",
       "count": 2
     },
     {
@@ -77,43 +69,23 @@
       "count": 2
     },
     {
-      "sector": "酒店餐饮",
-      "count": 1
+      "sector": "燃气Ⅱ",
+      "count": 2
     },
     {
-      "sector": "电机Ⅱ",
-      "count": 1
+      "sector": "专用设备",
+      "count": 2
     },
     {
-      "sector": "饮料乳品",
-      "count": 1
+      "sector": "电池",
+      "count": 2
     },
     {
-      "sector": "化学原料",
-      "count": 1
-    },
-    {
-      "sector": "医疗器械",
-      "count": 1
-    },
-    {
-      "sector": "文娱用品",
-      "count": 1
-    },
-    {
-      "sector": "普钢",
-      "count": 1
-    },
-    {
-      "sector": "养殖业",
-      "count": 1
+      "sector": "自动化设",
+      "count": 2
     },
     {
       "sector": "装修建材",
-      "count": 1
-    },
-    {
-      "sector": "元件",
       "count": 1
     },
     {
@@ -121,166 +93,90 @@
       "count": 1
     },
     {
-      "sector": "物流",
-      "count": 1
-    },
-    {
-      "sector": "农产品加",
-      "count": 1
-    },
-    {
       "sector": "其他电源",
       "count": 1
     },
     {
-      "sector": "通信服务",
+      "sector": "纺织制造",
+      "count": 1
+    },
+    {
+      "sector": "商用车",
+      "count": 1
+    },
+    {
+      "sector": "白色家电",
+      "count": 1
+    },
+    {
+      "sector": "环境治理",
+      "count": 1
+    },
+    {
+      "sector": "通用设备",
+      "count": 1
+    },
+    {
+      "sector": "专业工程",
       "count": 1
     },
     {
       "sector": "塑料",
       "count": 1
-    },
-    {
-      "sector": "光学光电",
-      "count": 1
-    },
-    {
-      "sector": "工程咨询",
-      "count": 1
-    },
-    {
-      "sector": "化妆品",
-      "count": 1
-    },
-    {
-      "sector": "旅游及景",
-      "count": 1
-    },
-    {
-      "sector": "专用设备",
-      "count": 1
-    },
-    {
-      "sector": "服装家纺",
-      "count": 1
-    },
-    {
-      "sector": "消费电子",
-      "count": 1
-    },
-    {
-      "sector": "家居用品",
-      "count": 1
     }
   ],
   "consecutiveLimitUps": [
     {
-      "code": "000721",
-      "name": "西安饮食",
-      "boards": 6,
-      "sector": "酒店餐饮",
-      "changePct": 9.956235885620117
-    },
-    {
       "code": "603370",
       "name": "华新精科",
-      "boards": 4,
+      "boards": 5,
       "sector": "电机Ⅱ",
-      "changePct": 9.990076065063477
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "boards": 3,
-      "sector": "IT服务Ⅱ",
-      "changePct": 9.963099479675293
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "boards": 3,
-      "sector": "电网设备",
-      "changePct": 10
-    },
-    {
-      "code": "605179",
-      "name": "一鸣食品",
-      "boards": 3,
-      "sector": "饮料乳品",
-      "changePct": 9.995782852172852
-    },
-    {
-      "code": "000409",
-      "name": "云鼎科技",
-      "boards": 2,
-      "sector": "IT服务Ⅱ",
-      "changePct": 9.98023796081543
-    },
-    {
-      "code": "000818",
-      "name": "航锦科技",
-      "boards": 2,
-      "sector": "化学原料",
-      "changePct": 9.980620384216309
-    },
-    {
-      "code": "001230",
-      "name": "劲旅环境",
-      "boards": 2,
-      "sector": "环境治理",
-      "changePct": 9.97286319732666
-    },
-    {
-      "code": "002432",
-      "name": "九安医疗",
-      "boards": 2,
-      "sector": "医疗器械",
-      "changePct": 9.99818229675293
-    },
-    {
-      "code": "003039",
-      "name": "顺控发展",
-      "boards": 2,
-      "sector": "环境治理",
-      "changePct": 10.008339881896973
-    },
-    {
-      "code": "301287",
-      "name": "康力源",
-      "boards": 2,
-      "sector": "文娱用品",
-      "changePct": 20
-    },
-    {
-      "code": "600126",
-      "name": "杭钢股份",
-      "boards": 2,
-      "sector": "普钢",
-      "changePct": 9.966216087341309
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "boards": 2,
-      "sector": "电力",
-      "changePct": 9.989142417907715
+      "changePct": 10.015037536621094
     },
     {
       "code": "600719",
       "name": "大连热电",
-      "boards": 2,
+      "boards": 3,
       "sector": "电力",
-      "changePct": 10.064934730529785
+      "changePct": 10.029498100280762
     },
     {
-      "code": "605011",
-      "name": "杭州热电",
+      "code": "000572",
+      "name": "海马汽车",
       "boards": 2,
-      "sector": "电力",
-      "changePct": 10.025062561035156
+      "sector": "乘用车",
+      "changePct": 10
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "boards": 2,
+      "sector": "装修建材",
+      "changePct": 9.996297836303711
+    },
+    {
+      "code": "001259",
+      "name": "利仁科技",
+      "boards": 2,
+      "sector": "小家电",
+      "changePct": 10.0081148147583
+    },
+    {
+      "code": "002364",
+      "name": "中恒电气",
+      "boards": 2,
+      "sector": "其他电源",
+      "changePct": 9.98307991027832
+    },
+    {
+      "code": "600376",
+      "name": "首开股份",
+      "boards": 2,
+      "sector": "房地产开",
+      "changePct": 9.923664093017578
     }
   ],
   "errors": [
-    "breadth: page 8: 502 Bad Gateway"
+    "breadth: 502 Bad Gateway"
   ]
 }
