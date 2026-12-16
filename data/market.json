@@ -1,45 +1,23 @@
 {
   "date": "2026-12-16",
-  "tradingDate": "2026-12-15",
-  "generatedAt": "2026-12-15T16:57:19.071Z",
+  "tradingDate": "2026-12-16",
+  "generatedAt": "2026-12-16T03:44:57.342Z",
   "source": "GitHub Actions · 东方财富公开接口",
-  "dataDate": "2026-12-15",
+  "dataDate": "2026-12-16",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1900,
+  "breadthCounted": 0,
   "unpriced": 0,
-  "indices": [
-    {
-      "code": "000001",
-      "name": "上证指数",
-      "price": 3627.56,
-      "change": -5.03,
-      "changePct": -0.14
-    },
-    {
-      "code": "399001",
-      "name": "深证成指",
-      "price": 10771.87,
-      "change": 22.99,
-      "changePct": 0.21
-    },
-    {
-      "code": "399006",
-      "name": "创业板指",
-      "price": 2329.16,
-      "change": 6.52,
-      "changePct": 0.28
-    }
-  ],
-  "total": 5937,
-  "up": 1900,
+  "indices": [],
+  "total": 0,
+  "up": 0,
   "down": 0,
   "flat": 0,
-  "netInflow": 18779013432,
-  "netInflowCount": 1900,
-  "netInflowComplete": true,
-  "limitUpCount": 40,
+  "netInflow": null,
+  "netInflowCount": 0,
+  "netInflowComplete": false,
+  "limitUpCount": 28,
   "downLimitCount": 0,
   "topSector": "半导体",
   "topSectorCount": 5,
@@ -50,42 +28,22 @@
     },
     {
       "sector": "房地产开",
-      "count": 3
-    },
-    {
-      "sector": "汽车零部",
-      "count": 3
+      "count": 2
     },
     {
       "sector": "电机Ⅱ",
-      "count": 3
-    },
-    {
-      "sector": "电力",
       "count": 2
     },
     {
-      "sector": "乘用车",
+      "sector": "环境治理",
       "count": 2
     },
     {
-      "sector": "小家电",
+      "sector": "元件",
       "count": 2
     },
     {
-      "sector": "燃气Ⅱ",
-      "count": 2
-    },
-    {
-      "sector": "专用设备",
-      "count": 2
-    },
-    {
-      "sector": "电池",
-      "count": 2
-    },
-    {
-      "sector": "自动化设",
+      "sector": "软件开发",
       "count": 2
     },
     {
@@ -93,95 +51,100 @@
       "count": 1
     },
     {
-      "sector": "其他电源",
+      "sector": "汽车零部",
       "count": 1
     },
     {
-      "sector": "环保设备",
+      "sector": "通信设备",
       "count": 1
     },
     {
-      "sector": "纺织制造",
+      "sector": "广告营销",
       "count": 1
     },
     {
-      "sector": "商用车",
+      "sector": "化学原料",
       "count": 1
     },
     {
-      "sector": "煤炭开采",
+      "sector": "消费电子",
       "count": 1
     },
     {
-      "sector": "一般零售",
+      "sector": "电网设备",
       "count": 1
     },
     {
-      "sector": "白色家电",
+      "sector": "造纸",
       "count": 1
     },
     {
-      "sector": "环境治理",
+      "sector": "摩托车及",
       "count": 1
     },
     {
-      "sector": "通用设备",
+      "sector": "电力",
       "count": 1
     },
     {
-      "sector": "专业工程",
+      "sector": "电池",
       "count": 1
     },
     {
-      "sector": "塑料",
+      "sector": "能源金属",
+      "count": 1
+    },
+    {
+      "sector": "其他电子",
       "count": 1
     }
   ],
   "consecutiveLimitUps": [
     {
-      "code": "600719",
-      "name": "大连热电",
-      "boards": 3,
-      "sector": "电力",
-      "changePct": 10.029498100280762
-    },
-    {
-      "code": "000572",
-      "name": "海马汽车",
-      "boards": 2,
-      "sector": "乘用车",
-      "changePct": 10
-    },
-    {
       "code": "001212",
       "name": "中旗新材",
-      "boards": 2,
+      "boards": 3,
       "sector": "装修建材",
-      "changePct": 9.996297836303711
-    },
-    {
-      "code": "001259",
-      "name": "利仁科技",
-      "boards": 2,
-      "sector": "小家电",
-      "changePct": 10.0081148147583
-    },
-    {
-      "code": "002364",
-      "name": "中恒电气",
-      "boards": 2,
-      "sector": "其他电源",
-      "changePct": 9.98307991027832
+      "changePct": 9.996633529663086
     },
     {
       "code": "600376",
       "name": "首开股份",
+      "boards": 3,
+      "sector": "房地产开",
+      "changePct": 10.06944465637207
+    },
+    {
+      "code": "002133",
+      "name": "广宇集团",
       "boards": 2,
       "sector": "房地产开",
-      "changePct": 9.923664093017578
+      "changePct": 9.920635223388672
+    },
+    {
+      "code": "003021",
+      "name": "兆威机电",
+      "boards": 2,
+      "sector": "电机Ⅱ",
+      "changePct": 10.002001762390137
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "boards": 2,
+      "sector": "半导体",
+      "changePct": 9.982332229614258
+    },
+    {
+      "code": "603926",
+      "name": "铁流股份",
+      "boards": 2,
+      "sector": "汽车零部",
+      "changePct": 10
     }
   ],
   "errors": [
-    "breadth: page 20: 502 Bad Gateway"
+    "indices: 502 Bad Gateway",
+    "breadth: 502 Bad Gateway"
   ]
 }
