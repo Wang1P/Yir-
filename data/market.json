@@ -1,45 +1,45 @@
 {
   "date": "2026-12-17",
   "tradingDate": "2026-12-17",
-  "generatedAt": "2026-12-17T03:27:19.028Z",
+  "generatedAt": "2026-12-17T15:05:50.915Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-17",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 2900,
-  "unpriced": 186,
+  "breadthCounted": 2300,
+  "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3617.79,
-      "change": -4.35,
-      "changePct": -0.12
+      "price": 3616.04,
+      "change": -6.1,
+      "changePct": -0.17
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10825.64,
-      "change": 19.45,
-      "changePct": 0.18
+      "price": 10813.23,
+      "change": 7.04,
+      "changePct": 0.07
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2364.37,
-      "change": 5.16,
-      "changePct": 0.22
+      "price": 2366.47,
+      "change": 7.26,
+      "changePct": 0.31
     }
   ],
   "total": 5937,
-  "up": 964,
-  "down": 1600,
-  "flat": 150,
-  "netInflow": -1337401256,
-  "netInflowCount": 2714,
-  "netInflowComplete": false,
-  "limitUpCount": 36,
+  "up": 2300,
+  "down": 0,
+  "flat": 0,
+  "netInflow": 25353653830,
+  "netInflowCount": 2300,
+  "netInflowComplete": true,
+  "limitUpCount": 48,
   "downLimitCount": 0,
   "topSector": "通信设备",
   "topSectorCount": 5,
@@ -49,24 +49,36 @@
       "count": 5
     },
     {
-      "sector": "消费电子",
-      "count": 5
-    },
-    {
       "sector": "汽车零部",
       "count": 5
     },
     {
+      "sector": "消费电子",
+      "count": 4
+    },
+    {
       "sector": "电网设备",
-      "count": 2
+      "count": 3
     },
     {
       "sector": "IT服务Ⅱ",
-      "count": 2
+      "count": 3
     },
     {
       "sector": "房地产开",
-      "count": 1
+      "count": 2
+    },
+    {
+      "sector": "化学制品",
+      "count": 2
+    },
+    {
+      "sector": "计算机设",
+      "count": 2
+    },
+    {
+      "sector": "专用设备",
+      "count": 2
     },
     {
       "sector": "半导体",
@@ -89,7 +101,15 @@
       "count": 1
     },
     {
-      "sector": "计算机设",
+      "sector": "物流",
+      "count": 1
+    },
+    {
+      "sector": "造纸",
+      "count": 1
+    },
+    {
+      "sector": "照明设备",
       "count": 1
     },
     {
@@ -105,7 +125,23 @@
       "count": 1
     },
     {
+      "sector": "农产品加",
+      "count": 1
+    },
+    {
+      "sector": "电池",
+      "count": 1
+    },
+    {
       "sector": "医疗器械",
+      "count": 1
+    },
+    {
+      "sector": "动物保健",
+      "count": 1
+    },
+    {
+      "sector": "食品加工",
       "count": 1
     },
     {
@@ -117,15 +153,7 @@
       "count": 1
     },
     {
-      "sector": "化学制品",
-      "count": 1
-    },
-    {
-      "sector": "燃气Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "专用设备",
+      "sector": "通用设备",
       "count": 1
     },
     {
@@ -192,6 +220,6 @@
     }
   ],
   "errors": [
-    "breadth: page 3: 502 Bad Gateway"
+    "breadth: page 24: 502 Bad Gateway"
   ]
 }
