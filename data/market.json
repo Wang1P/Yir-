@@ -1,115 +1,55 @@
 {
   "date": "2026-12-22",
-  "tradingDate": "2026-12-21",
-  "generatedAt": "2026-12-21T17:55:39.469Z",
+  "tradingDate": "2026-12-22",
+  "generatedAt": "2026-12-22T04:04:35.673Z",
   "source": "GitHub Actions · 东方财富公开接口",
-  "dataDate": "2026-12-21",
+  "dataDate": "2026-12-22",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
-  "breadthComplete": false,
-  "breadthCounted": 3800,
-  "unpriced": 0,
+  "breadthComplete": true,
+  "breadthCounted": 5938,
+  "unpriced": 363,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3624.26,
-      "change": 4.52,
-      "changePct": 0.12
+      "price": 3607.21,
+      "change": -17.05,
+      "changePct": -0.47
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10833.03,
-      "change": 110.48,
-      "changePct": 1.03
+      "price": 10702.73,
+      "change": -130.3,
+      "changePct": -1.2
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2365.32,
-      "change": 26.93,
-      "changePct": 1.15
+      "price": 2320.79,
+      "change": -44.53,
+      "changePct": -1.88
     }
   ],
-  "total": 5937,
-  "up": 3800,
-  "down": 0,
-  "flat": 0,
-  "netInflow": 39137470952,
-  "netInflowCount": 3800,
-  "netInflowComplete": true,
-  "limitUpCount": 86,
+  "total": 5938,
+  "up": 1206,
+  "down": 4228,
+  "flat": 141,
+  "netInflow": -36546397425,
+  "netInflowCount": 5575,
+  "netInflowComplete": false,
+  "limitUpCount": 24,
   "downLimitCount": 0,
-  "topSector": "软件开发",
-  "topSectorCount": 12,
+  "topSector": "汽车零部",
+  "topSectorCount": 4,
   "sectorLimitUps": [
     {
-      "sector": "软件开发",
-      "count": 12
-    },
-    {
-      "sector": "IT服务Ⅱ",
-      "count": 8
-    },
-    {
-      "sector": "计算机设",
-      "count": 5
-    },
-    {
       "sector": "汽车零部",
-      "count": 5
+      "count": 4
     },
     {
-      "sector": "专用设备",
-      "count": 5
-    },
-    {
-      "sector": "通信设备",
-      "count": 3
-    },
-    {
-      "sector": "照明设备",
-      "count": 3
-    },
-    {
-      "sector": "装修装饰",
-      "count": 3
-    },
-    {
-      "sector": "生物制品",
-      "count": 3
-    },
-    {
-      "sector": "消费电子",
-      "count": 2
-    },
-    {
-      "sector": "旅游及景",
-      "count": 2
-    },
-    {
-      "sector": "农化制品",
-      "count": 2
-    },
-    {
-      "sector": "广告营销",
-      "count": 2
-    },
-    {
-      "sector": "电视广播",
-      "count": 2
-    },
-    {
-      "sector": "通用设备",
-      "count": 2
-    },
-    {
-      "sector": "化学制品",
-      "count": 2
-    },
-    {
-      "sector": "铁路公路",
+      "sector": "休闲食品",
       "count": 2
     },
     {
@@ -117,11 +57,15 @@
       "count": 1
     },
     {
-      "sector": "家电零部",
+      "sector": "IT服务Ⅱ",
       "count": 1
     },
     {
-      "sector": "一般零售",
+      "sector": "旅游及景",
+      "count": 1
+    },
+    {
+      "sector": "农化制品",
       "count": 1
     },
     {
@@ -129,51 +73,11 @@
       "count": 1
     },
     {
-      "sector": "物流",
+      "sector": "专用设备",
       "count": 1
     },
     {
-      "sector": "橡胶",
-      "count": 1
-    },
-    {
-      "sector": "化学制药",
-      "count": 1
-    },
-    {
-      "sector": "中药Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "医疗器械",
-      "count": 1
-    },
-    {
-      "sector": "光伏设备",
-      "count": 1
-    },
-    {
-      "sector": "通信服务",
-      "count": 1
-    },
-    {
-      "sector": "航空装备",
-      "count": 1
-    },
-    {
-      "sector": "影视院线",
-      "count": 1
-    },
-    {
-      "sector": "燃气Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "医药商业",
-      "count": 1
-    },
-    {
-      "sector": "家居用品",
+      "sector": "装修装饰",
       "count": 1
     },
     {
@@ -181,96 +85,124 @@
       "count": 1
     },
     {
-      "sector": "休闲食品",
-      "count": 1
-    },
-    {
       "sector": "基础建设",
       "count": 1
     },
     {
-      "sector": "自动化设",
+      "sector": "计算机设",
       "count": 1
     },
     {
-      "sector": "塑料",
+      "sector": "化学制药",
       "count": 1
     },
     {
-      "sector": "出版",
+      "sector": "炼化及贸",
       "count": 1
     },
     {
-      "sector": "医疗服务",
+      "sector": "其他电源",
+      "count": 1
+    },
+    {
+      "sector": "家居用品",
+      "count": 1
+    },
+    {
+      "sector": "通用设备",
+      "count": 1
+    },
+    {
+      "sector": "铁路公路",
+      "count": 1
+    },
+    {
+      "sector": "家电零部",
+      "count": 1
+    },
+    {
+      "sector": "调味发酵",
       "count": 1
     }
   ],
   "consecutiveLimitUps": [
     {
-      "code": "002045",
-      "name": "国光电器",
-      "boards": 4,
-      "sector": "消费电子",
-      "changePct": 10.029717445373535
-    },
-    {
       "code": "000573",
       "name": "粤宏远Ａ",
-      "boards": 3,
+      "boards": 4,
       "sector": "房地产开",
-      "changePct": 10.059171676635742
+      "changePct": 10.035842895507812
     },
     {
       "code": "002368",
       "name": "太极股份",
-      "boards": 3,
+      "boards": 4,
       "sector": "IT服务Ⅱ",
-      "changePct": 9.98603343963623
-    },
-    {
-      "code": "002583",
-      "name": "海能达",
-      "boards": 3,
-      "sector": "通信设备",
-      "changePct": 10.04878044128418
-    },
-    {
-      "code": "002724",
-      "name": "海洋王",
-      "boards": 3,
-      "sector": "照明设备",
-      "changePct": 10.008627891540527
-    },
-    {
-      "code": "603578",
-      "name": "三星新材",
-      "boards": 3,
-      "sector": "家电零部",
-      "changePct": 10.055866241455078
+      "changePct": 10.031745910644531
     },
     {
       "code": "000796",
       "name": "凯撒旅业",
-      "boards": 2,
+      "boards": 3,
       "sector": "旅游及景",
-      "changePct": 10.059171676635742
+      "changePct": 9.946236610412598
     },
     {
-      "code": "000888",
-      "name": "峨眉山Ａ",
-      "boards": 2,
-      "sector": "旅游及景",
-      "changePct": 10.026738166809082
-    },
-    {
-      "code": "603360",
-      "name": "百傲化学",
+      "code": "000525",
+      "name": "红太阳",
       "boards": 2,
       "sector": "农化制品",
-      "changePct": 9.966499328613281
+      "changePct": 9.981851577758789
+    },
+    {
+      "code": "000736",
+      "name": "中交发展",
+      "boards": 2,
+      "sector": "房地产服",
+      "changePct": 10.050251007080078
+    },
+    {
+      "code": "002021",
+      "name": "中捷资源",
+      "boards": 2,
+      "sector": "专用设备",
+      "changePct": 10.132158279418945
+    },
+    {
+      "code": "002482",
+      "name": "广田集团",
+      "boards": 2,
+      "sector": "装修装饰",
+      "changePct": 10.30927848815918
+    },
+    {
+      "code": "603712",
+      "name": "七一二",
+      "boards": 2,
+      "sector": "军工电子",
+      "changePct": 10.03184700012207
+    },
+    {
+      "code": "603777",
+      "name": "来伊份",
+      "boards": 2,
+      "sector": "休闲食品",
+      "changePct": 10.00758171081543
+    },
+    {
+      "code": "603955",
+      "name": "灵动股份",
+      "boards": 2,
+      "sector": "基础建设",
+      "changePct": 9.993849754333496
+    },
+    {
+      "code": "605118",
+      "name": "力鼎光电",
+      "boards": 2,
+      "sector": "计算机设",
+      "changePct": 9.98873519897461
     }
   ],
-  "errors": [
-    "breadth: page 38: 502 Bad Gateway"
-  ]
+  "errors": []
 }
