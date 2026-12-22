@@ -1,55 +1,63 @@
 {
   "date": "2026-12-22",
   "tradingDate": "2026-12-22",
-  "generatedAt": "2026-12-22T04:04:35.673Z",
+  "generatedAt": "2026-12-22T15:53:57.792Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-22",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
-  "breadthComplete": true,
-  "breadthCounted": 5938,
-  "unpriced": 363,
+  "breadthComplete": false,
+  "breadthCounted": 0,
+  "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3607.21,
-      "change": -17.05,
-      "changePct": -0.47
+      "price": 3603.06,
+      "change": -21.2,
+      "changePct": -0.58
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10702.73,
-      "change": -130.3,
-      "changePct": -1.2
+      "price": 10621.37,
+      "change": -211.66,
+      "changePct": -1.95
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2320.79,
-      "change": -44.53,
-      "changePct": -1.88
+      "price": 2284.84,
+      "change": -80.48,
+      "changePct": -3.4
     }
   ],
-  "total": 5938,
-  "up": 1206,
-  "down": 4228,
-  "flat": 141,
-  "netInflow": -36546397425,
-  "netInflowCount": 5575,
+  "total": 0,
+  "up": 0,
+  "down": 0,
+  "flat": 0,
+  "netInflow": null,
+  "netInflowCount": 0,
   "netInflowComplete": false,
-  "limitUpCount": 24,
+  "limitUpCount": 32,
   "downLimitCount": 0,
   "topSector": "汽车零部",
-  "topSectorCount": 4,
+  "topSectorCount": 6,
   "sectorLimitUps": [
     {
       "sector": "汽车零部",
-      "count": 4
+      "count": 6
+    },
+    {
+      "sector": "农化制品",
+      "count": 3
     },
     {
       "sector": "休闲食品",
+      "count": 2
+    },
+    {
+      "sector": "调味发酵",
       "count": 2
     },
     {
@@ -57,15 +65,7 @@
       "count": 1
     },
     {
-      "sector": "IT服务Ⅱ",
-      "count": 1
-    },
-    {
       "sector": "旅游及景",
-      "count": 1
-    },
-    {
-      "sector": "农化制品",
       "count": 1
     },
     {
@@ -73,7 +73,7 @@
       "count": 1
     },
     {
-      "sector": "专用设备",
+      "sector": "橡胶",
       "count": 1
     },
     {
@@ -81,15 +81,19 @@
       "count": 1
     },
     {
+      "sector": "燃气Ⅱ",
+      "count": 1
+    },
+    {
       "sector": "军工电子",
       "count": 1
     },
     {
-      "sector": "基础建设",
+      "sector": "计算机设",
       "count": 1
     },
     {
-      "sector": "计算机设",
+      "sector": "金属新材",
       "count": 1
     },
     {
@@ -105,7 +109,15 @@
       "count": 1
     },
     {
+      "sector": "IT服务Ⅱ",
+      "count": 1
+    },
+    {
       "sector": "家居用品",
+      "count": 1
+    },
+    {
+      "sector": "半导体",
       "count": 1
     },
     {
@@ -117,11 +129,11 @@
       "count": 1
     },
     {
-      "sector": "家电零部",
+      "sector": "电池",
       "count": 1
     },
     {
-      "sector": "调味发酵",
+      "sector": "家电零部",
       "count": 1
     }
   ],
@@ -132,13 +144,6 @@
       "boards": 4,
       "sector": "房地产开",
       "changePct": 10.035842895507812
-    },
-    {
-      "code": "002368",
-      "name": "太极股份",
-      "boards": 4,
-      "sector": "IT服务Ⅱ",
-      "changePct": 10.031745910644531
     },
     {
       "code": "000796",
@@ -162,11 +167,11 @@
       "changePct": 10.050251007080078
     },
     {
-      "code": "002021",
-      "name": "中捷资源",
+      "code": "001325",
+      "name": "元创股份",
       "boards": 2,
-      "sector": "专用设备",
-      "changePct": 10.132158279418945
+      "sector": "橡胶",
+      "changePct": 10.011154174804688
     },
     {
       "code": "002482",
@@ -174,6 +179,27 @@
       "boards": 2,
       "sector": "装修装饰",
       "changePct": 10.30927848815918
+    },
+    {
+      "code": "603080",
+      "name": "新疆火炬",
+      "boards": 2,
+      "sector": "燃气Ⅱ",
+      "changePct": 9.996979713439941
+    },
+    {
+      "code": "603293",
+      "name": "埃泰克",
+      "boards": 2,
+      "sector": "汽车零部",
+      "changePct": 10.00971794128418
+    },
+    {
+      "code": "603360",
+      "name": "百傲化学",
+      "boards": 2,
+      "sector": "农化制品",
+      "changePct": -100
     },
     {
       "code": "603712",
@@ -190,13 +216,6 @@
       "changePct": 10.00758171081543
     },
     {
-      "code": "603955",
-      "name": "灵动股份",
-      "boards": 2,
-      "sector": "基础建设",
-      "changePct": 9.993849754333496
-    },
-    {
       "code": "605118",
       "name": "力鼎光电",
       "boards": 2,
@@ -204,5 +223,7 @@
       "changePct": 9.98873519897461
     }
   ],
-  "errors": []
+  "errors": [
+    "breadth: 502 Bad Gateway"
+  ]
 }
