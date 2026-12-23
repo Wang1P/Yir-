@@ -1,95 +1,71 @@
 {
-  "date": "2026-12-22",
-  "tradingDate": "2026-12-22",
-  "generatedAt": "2026-12-22T15:53:57.792Z",
+  "date": "2026-12-23",
+  "tradingDate": "2026-12-23",
+  "generatedAt": "2026-12-23T03:32:43.567Z",
   "source": "GitHub Actions · 东方财富公开接口",
-  "dataDate": "2026-12-22",
+  "dataDate": "2026-12-23",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 0,
-  "unpriced": 0,
+  "breadthCounted": 2800,
+  "unpriced": 364,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3603.06,
-      "change": -21.2,
-      "changePct": -0.58
+      "price": 3591.56,
+      "change": -11.5,
+      "changePct": -0.32
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10621.37,
-      "change": -211.66,
-      "changePct": -1.95
+      "price": 10546.35,
+      "change": -75.02,
+      "changePct": -0.71
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2284.84,
-      "change": -80.48,
-      "changePct": -3.4
+      "price": 2260.64,
+      "change": -24.2,
+      "changePct": -1.06
     }
   ],
-  "total": 0,
-  "up": 0,
-  "down": 0,
-  "flat": 0,
-  "netInflow": null,
-  "netInflowCount": 0,
+  "total": 5939,
+  "up": 968,
+  "down": 1370,
+  "flat": 98,
+  "netInflow": 9994505426,
+  "netInflowCount": 2436,
   "netInflowComplete": false,
-  "limitUpCount": 32,
+  "limitUpCount": 28,
   "downLimitCount": 0,
   "topSector": "汽车零部",
-  "topSectorCount": 6,
+  "topSectorCount": 2,
   "sectorLimitUps": [
     {
       "sector": "汽车零部",
-      "count": 6
-    },
-    {
-      "sector": "农化制品",
-      "count": 3
-    },
-    {
-      "sector": "休闲食品",
       "count": 2
     },
     {
-      "sector": "调味发酵",
+      "sector": "家居用品",
+      "count": 2
+    },
+    {
+      "sector": "通信设备",
+      "count": 2
+    },
+    {
+      "sector": "包装印刷",
+      "count": 2
+    },
+    {
+      "sector": "军工电子",
       "count": 2
     },
     {
       "sector": "房地产开",
-      "count": 1
-    },
-    {
-      "sector": "旅游及景",
-      "count": 1
-    },
-    {
-      "sector": "房地产服",
-      "count": 1
-    },
-    {
-      "sector": "橡胶",
-      "count": 1
-    },
-    {
-      "sector": "装修装饰",
-      "count": 1
-    },
-    {
-      "sector": "燃气Ⅱ",
-      "count": 1
-    },
-    {
-      "sector": "军工电子",
-      "count": 1
-    },
-    {
-      "sector": "计算机设",
       "count": 1
     },
     {
@@ -97,15 +73,19 @@
       "count": 1
     },
     {
-      "sector": "化学制药",
+      "sector": "调味发酵",
       "count": 1
     },
     {
-      "sector": "炼化及贸",
+      "sector": "非金属材",
       "count": 1
     },
     {
-      "sector": "其他电源",
+      "sector": "小家电",
+      "count": 1
+    },
+    {
+      "sector": "农产品加",
       "count": 1
     },
     {
@@ -113,7 +93,11 @@
       "count": 1
     },
     {
-      "sector": "家居用品",
+      "sector": "电子化学",
+      "count": 1
+    },
+    {
+      "sector": "物流",
       "count": 1
     },
     {
@@ -121,19 +105,35 @@
       "count": 1
     },
     {
-      "sector": "通用设备",
-      "count": 1
-    },
-    {
-      "sector": "铁路公路",
-      "count": 1
-    },
-    {
       "sector": "电池",
       "count": 1
     },
     {
-      "sector": "家电零部",
+      "sector": "渔业",
+      "count": 1
+    },
+    {
+      "sector": "专用设备",
+      "count": 1
+    },
+    {
+      "sector": "医药商业",
+      "count": 1
+    },
+    {
+      "sector": "服装家纺",
+      "count": 1
+    },
+    {
+      "sector": "橡胶",
+      "count": 1
+    },
+    {
+      "sector": "医疗器械",
+      "count": 1
+    },
+    {
+      "sector": "酒店餐饮",
       "count": 1
     }
   ],
@@ -141,89 +141,40 @@
     {
       "code": "000573",
       "name": "粤宏远Ａ",
-      "boards": 4,
+      "boards": 5,
       "sector": "房地产开",
-      "changePct": 10.035842895507812
+      "changePct": 9.934853553771973
     },
     {
-      "code": "000796",
-      "name": "凯撒旅业",
-      "boards": 3,
-      "sector": "旅游及景",
-      "changePct": 9.946236610412598
-    },
-    {
-      "code": "000525",
-      "name": "红太阳",
+      "code": "000795",
+      "name": "英洛华",
       "boards": 2,
-      "sector": "农化制品",
-      "changePct": 9.981851577758789
+      "sector": "金属新材",
+      "changePct": 10.032715797424316
     },
     {
-      "code": "000736",
-      "name": "中交发展",
-      "boards": 2,
-      "sector": "房地产服",
-      "changePct": 10.050251007080078
-    },
-    {
-      "code": "001325",
-      "name": "元创股份",
-      "boards": 2,
-      "sector": "橡胶",
-      "changePct": 10.011154174804688
-    },
-    {
-      "code": "002482",
-      "name": "广田集团",
-      "boards": 2,
-      "sector": "装修装饰",
-      "changePct": 10.30927848815918
-    },
-    {
-      "code": "603080",
-      "name": "新疆火炬",
-      "boards": 2,
-      "sector": "燃气Ⅱ",
-      "changePct": 9.996979713439941
-    },
-    {
-      "code": "603293",
-      "name": "埃泰克",
+      "code": "002101",
+      "name": "广东鸿图",
       "boards": 2,
       "sector": "汽车零部",
-      "changePct": 10.00971794128418
+      "changePct": 9.987516403198242
     },
     {
-      "code": "603360",
-      "name": "百傲化学",
+      "code": "002918",
+      "name": "蒙娜丽莎",
       "boards": 2,
-      "sector": "农化制品",
-      "changePct": -100
+      "sector": "家居用品",
+      "changePct": 9.978070259094238
     },
     {
-      "code": "603712",
-      "name": "七一二",
+      "code": "603696",
+      "name": "安记食品",
       "boards": 2,
-      "sector": "军工电子",
-      "changePct": 10.03184700012207
-    },
-    {
-      "code": "603777",
-      "name": "来伊份",
-      "boards": 2,
-      "sector": "休闲食品",
-      "changePct": 10.00758171081543
-    },
-    {
-      "code": "605118",
-      "name": "力鼎光电",
-      "boards": 2,
-      "sector": "计算机设",
-      "changePct": 9.98873519897461
+      "sector": "调味发酵",
+      "changePct": 10.029069900512695
     }
   ],
   "errors": [
-    "breadth: 502 Bad Gateway"
+    "breadth: page 29: 502 Bad Gateway"
   ]
 }
