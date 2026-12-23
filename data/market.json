@@ -1,55 +1,59 @@
 {
   "date": "2026-12-23",
   "tradingDate": "2026-12-23",
-  "generatedAt": "2026-12-23T03:32:43.567Z",
+  "generatedAt": "2026-12-23T15:48:28.648Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-23",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 2800,
-  "unpriced": 364,
+  "breadthCounted": 0,
+  "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3591.56,
-      "change": -11.5,
-      "changePct": -0.32
+      "price": 3578.63,
+      "change": -24.43,
+      "changePct": -0.68
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10546.35,
-      "change": -75.02,
-      "changePct": -0.71
+      "price": 10437.29,
+      "change": -184.08,
+      "changePct": -1.73
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2260.64,
-      "change": -24.2,
-      "changePct": -1.06
+      "price": 2227.33,
+      "change": -57.51,
+      "changePct": -2.52
     }
   ],
-  "total": 5939,
-  "up": 968,
-  "down": 1370,
-  "flat": 98,
-  "netInflow": 9994505426,
-  "netInflowCount": 2436,
+  "total": 0,
+  "up": 0,
+  "down": 0,
+  "flat": 0,
+  "netInflow": null,
+  "netInflowCount": 0,
   "netInflowComplete": false,
-  "limitUpCount": 28,
+  "limitUpCount": 32,
   "downLimitCount": 0,
   "topSector": "汽车零部",
-  "topSectorCount": 2,
+  "topSectorCount": 4,
   "sectorLimitUps": [
     {
       "sector": "汽车零部",
-      "count": 2
+      "count": 4
     },
     {
       "sector": "家居用品",
+      "count": 3
+    },
+    {
+      "sector": "小家电",
       "count": 2
     },
     {
@@ -58,10 +62,6 @@
     },
     {
       "sector": "包装印刷",
-      "count": 2
-    },
-    {
-      "sector": "军工电子",
       "count": 2
     },
     {
@@ -81,10 +81,6 @@
       "count": 1
     },
     {
-      "sector": "小家电",
-      "count": 1
-    },
-    {
       "sector": "农产品加",
       "count": 1
     },
@@ -93,7 +89,15 @@
       "count": 1
     },
     {
+      "sector": "军工电子",
+      "count": 1
+    },
+    {
       "sector": "电子化学",
+      "count": 1
+    },
+    {
+      "sector": "饲料",
       "count": 1
     },
     {
@@ -101,19 +105,19 @@
       "count": 1
     },
     {
+      "sector": "环境治理",
+      "count": 1
+    },
+    {
       "sector": "半导体",
       "count": 1
     },
     {
-      "sector": "电池",
+      "sector": "环保设备",
       "count": 1
     },
     {
       "sector": "渔业",
-      "count": 1
-    },
-    {
-      "sector": "专用设备",
       "count": 1
     },
     {
@@ -125,7 +129,7 @@
       "count": 1
     },
     {
-      "sector": "橡胶",
+      "sector": "家电零部",
       "count": 1
     },
     {
@@ -175,6 +179,6 @@
     }
   ],
   "errors": [
-    "breadth: page 29: 502 Bad Gateway"
+    "breadth: 502 Bad Gateway"
   ]
 }
