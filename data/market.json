@@ -1,52 +1,52 @@
 {
   "date": "2026-12-25",
   "tradingDate": "2026-12-25",
-  "generatedAt": "2026-12-25T03:18:51.215Z",
+  "generatedAt": "2026-12-25T15:44:30.574Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-25",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 4400,
-  "unpriced": 367,
+  "breadthCounted": 3700,
+  "unpriced": 361,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3574.63,
-      "change": -9.09,
-      "changePct": -0.25
+      "price": 3557.74,
+      "change": -25.98,
+      "changePct": -0.72
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10391.58,
-      "change": -86.48,
-      "changePct": -0.83
+      "price": 10310.05,
+      "change": -168.01,
+      "changePct": -1.6
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2213.9,
-      "change": -24.14,
-      "changePct": -1.08
+      "price": 2189.33,
+      "change": -48.71,
+      "changePct": -2.18
     }
   ],
   "total": 5939,
-  "up": 1009,
-  "down": 2930,
-  "flat": 94,
-  "netInflow": -2020627423,
-  "netInflowCount": 4033,
+  "up": 735,
+  "down": 2548,
+  "flat": 56,
+  "netInflow": -7302236177,
+  "netInflowCount": 3338,
   "netInflowComplete": false,
   "limitUpCount": 24,
   "downLimitCount": 0,
   "topSector": "软件开发",
-  "topSectorCount": 3,
+  "topSectorCount": 4,
   "sectorLimitUps": [
     {
       "sector": "软件开发",
-      "count": 3
+      "count": 4
     },
     {
       "sector": "电池",
@@ -77,7 +77,7 @@
       "count": 1
     },
     {
-      "sector": "专业工程",
+      "sector": "专用设备",
       "count": 1
     },
     {
@@ -114,10 +114,6 @@
     },
     {
       "sector": "电力",
-      "count": 1
-    },
-    {
-      "sector": "专用设备",
       "count": 1
     }
   ],
@@ -163,9 +159,16 @@
       "boards": 2,
       "sector": "玻璃玻纤",
       "changePct": 9.90099048614502
+    },
+    {
+      "code": "600579",
+      "name": "中化装备",
+      "boards": 2,
+      "sector": "专用设备",
+      "changePct": 9.954751014709473
     }
   ],
   "errors": [
-    "breadth: page 45: 502 Bad Gateway"
+    "breadth: page 38: 502 Bad Gateway"
   ]
 }
