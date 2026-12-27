@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "tradingDate": "2026-12-25",
-  "generatedAt": "2026-12-26T03:16:25.811Z",
+  "generatedAt": "2026-12-27T02:45:08.627Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-25",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1000,
-  "unpriced": 227,
+  "breadthCounted": 0,
+  "unpriced": 0,
   "indices": [
     {
       "code": "000001",
@@ -32,12 +32,12 @@
       "changePct": -2.18
     }
   ],
-  "total": 5939,
-  "up": 735,
+  "total": 0,
+  "up": 0,
   "down": 0,
-  "flat": 38,
-  "netInflow": 11691173428,
-  "netInflowCount": 772,
+  "flat": 0,
+  "netInflow": null,
+  "netInflowCount": 0,
   "netInflowComplete": false,
   "limitUpCount": 24,
   "downLimitCount": 0,
@@ -169,6 +169,6 @@
     }
   ],
   "errors": [
-    "breadth: page 11: 502 Bad Gateway"
+    "breadth: 502 Bad Gateway"
   ]
 }
