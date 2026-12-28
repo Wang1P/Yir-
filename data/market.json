@@ -1,55 +1,33 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "tradingDate": "2026-12-28",
-  "generatedAt": "2026-12-28T03:08:48.630Z",
+  "generatedAt": "2026-12-28T19:03:04.357Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-28",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 4300,
-  "unpriced": 371,
-  "indices": [
-    {
-      "code": "000001",
-      "name": "上证指数",
-      "price": 3555.78,
-      "change": -1.96,
-      "changePct": -0.06
-    },
-    {
-      "code": "399001",
-      "name": "深证成指",
-      "price": 10277.13,
-      "change": -32.92,
-      "changePct": -0.32
-    },
-    {
-      "code": "399006",
-      "name": "创业板指",
-      "price": 2191.56,
-      "change": 2.23,
-      "changePct": 0.1
-    }
-  ],
-  "total": 5940,
-  "up": 2398,
-  "down": 1314,
-  "flat": 217,
-  "netInflow": 5895724756,
-  "netInflowCount": 3929,
+  "breadthCounted": 0,
+  "unpriced": 0,
+  "indices": [],
+  "total": 0,
+  "up": 0,
+  "down": 0,
+  "flat": 0,
+  "netInflow": null,
+  "netInflowCount": 0,
   "netInflowComplete": false,
-  "limitUpCount": 38,
+  "limitUpCount": 44,
   "downLimitCount": 0,
-  "topSector": "专用设备",
-  "topSectorCount": 5,
+  "topSector": "通用设备",
+  "topSectorCount": 4,
   "sectorLimitUps": [
     {
-      "sector": "专用设备",
-      "count": 5
+      "sector": "通用设备",
+      "count": 4
     },
     {
-      "sector": "通用设备",
+      "sector": "专用设备",
       "count": 4
     },
     {
@@ -57,15 +35,19 @@
       "count": 3
     },
     {
+      "sector": "通信设备",
+      "count": 3
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 2
+    },
+    {
       "sector": "电力",
       "count": 2
     },
     {
       "sector": "消费电子",
-      "count": 2
-    },
-    {
-      "sector": "通信设备",
       "count": 2
     },
     {
@@ -78,6 +60,10 @@
     },
     {
       "sector": "软件开发",
+      "count": 1
+    },
+    {
+      "sector": "造纸",
       "count": 1
     },
     {
@@ -101,7 +87,7 @@
       "count": 1
     },
     {
-      "sector": "小家电",
+      "sector": "风电设备",
       "count": 1
     },
     {
@@ -109,7 +95,15 @@
       "count": 1
     },
     {
-      "sector": "汽车零部",
+      "sector": "装修建材",
+      "count": 1
+    },
+    {
+      "sector": "服装家纺",
+      "count": 1
+    },
+    {
+      "sector": "化学原料",
       "count": 1
     },
     {
@@ -129,7 +123,11 @@
       "count": 1
     },
     {
-      "sector": "半导体",
+      "sector": "非金属材",
+      "count": 1
+    },
+    {
+      "sector": "医疗器械",
       "count": 1
     },
     {
@@ -148,6 +146,20 @@
       "boards": 3,
       "sector": "软件开发",
       "changePct": 10.035419464111328
+    },
+    {
+      "code": "002235",
+      "name": "安妮股份",
+      "boards": 2,
+      "sector": "造纸",
+      "changePct": 10.055096626281738
+    },
+    {
+      "code": "002474",
+      "name": "榕基软件",
+      "boards": 2,
+      "sector": "IT服务Ⅱ",
+      "changePct": 9.984151840209961
     },
     {
       "code": "002645",
@@ -172,6 +184,7 @@
     }
   ],
   "errors": [
-    "breadth: page 39: 502 Bad Gateway"
+    "indices: 502 Bad Gateway",
+    "breadth: 502 Bad Gateway"
   ]
 }
