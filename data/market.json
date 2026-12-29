@@ -1,83 +1,87 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "tradingDate": "2026-12-29",
-  "generatedAt": "2026-12-29T04:49:31.868Z",
+  "generatedAt": "2026-12-29T16:32:53.093Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-29",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
   "breadthCounted": 4300,
-  "unpriced": 364,
+  "unpriced": 362,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3562.14,
-      "change": 8.47,
-      "changePct": 0.24
+      "price": 3562.5,
+      "change": 8.83,
+      "changePct": 0.25
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10346.06,
-      "change": 71.18,
-      "changePct": 0.69
+      "price": 10317.81,
+      "change": 42.93,
+      "changePct": 0.42
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2216.87,
-      "change": 22.47,
-      "changePct": 1.02
+      "price": 2199.48,
+      "change": 5.08,
+      "changePct": 0.23
     }
   ],
   "total": 5940,
-  "up": 3438,
-  "down": 350,
-  "flat": 148,
-  "netInflow": 22762030083,
+  "up": 3472,
+  "down": 314,
+  "flat": 152,
+  "netInflow": 22021027111,
   "netInflowCount": 3936,
   "netInflowComplete": false,
-  "limitUpCount": 46,
+  "limitUpCount": 60,
   "downLimitCount": 0,
   "topSector": "软件开发",
-  "topSectorCount": 6,
+  "topSectorCount": 7,
   "sectorLimitUps": [
     {
       "sector": "软件开发",
-      "count": 6
-    },
-    {
-      "sector": "计算机设",
-      "count": 6
+      "count": 7
     },
     {
       "sector": "汽车零部",
-      "count": 6
+      "count": 7
+    },
+    {
+      "sector": "计算机设",
+      "count": 5
     },
     {
       "sector": "通用设备",
-      "count": 3
+      "count": 4
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "count": 4
     },
     {
       "sector": "通信设备",
       "count": 3
     },
     {
-      "sector": "IT服务Ⅱ",
+      "sector": "专用设备",
       "count": 3
     },
     {
-      "sector": "服装家纺",
-      "count": 1
-    },
-    {
       "sector": "房地产开",
-      "count": 1
+      "count": 2
     },
     {
-      "sector": "专用设备",
+      "sector": "旅游及景",
+      "count": 2
+    },
+    {
+      "sector": "服装家纺",
       "count": 1
     },
     {
@@ -89,11 +93,11 @@
       "count": 1
     },
     {
-      "sector": "医疗服务",
+      "sector": "酒店餐饮",
       "count": 1
     },
     {
-      "sector": "酒店餐饮",
+      "sector": "金属新材",
       "count": 1
     },
     {
@@ -117,11 +121,23 @@
       "count": 1
     },
     {
+      "sector": "小家电",
+      "count": 1
+    },
+    {
+      "sector": "摩托车及",
+      "count": 1
+    },
+    {
       "sector": "环境治理",
       "count": 1
     },
     {
-      "sector": "半导体",
+      "sector": "环保设备",
+      "count": 1
+    },
+    {
+      "sector": "非白酒",
       "count": 1
     },
     {
@@ -133,11 +149,23 @@
       "count": 1
     },
     {
-      "sector": "家电零部",
+      "sector": "化学制品",
       "count": 1
     },
     {
       "sector": "电机Ⅱ",
+      "count": 1
+    },
+    {
+      "sector": "电网设备",
+      "count": 1
+    },
+    {
+      "sector": "饮料乳品",
+      "count": 1
+    },
+    {
+      "sector": "一般零售",
       "count": 1
     },
     {
