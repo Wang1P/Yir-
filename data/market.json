@@ -1,55 +1,63 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "tradingDate": "2026-12-30",
-  "generatedAt": "2026-12-30T03:40:37.230Z",
+  "generatedAt": "2026-12-30T16:48:39.452Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-30",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 1300,
+  "breadthCounted": 2500,
   "unpriced": 364,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3557.79,
-      "change": -4.71,
-      "changePct": -0.13
+      "price": 3583.57,
+      "change": 21.07,
+      "changePct": 0.59
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10232.34,
-      "change": -85.47,
-      "changePct": -0.83
+      "price": 10324.18,
+      "change": 6.37,
+      "changePct": 0.06
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2177.28,
-      "change": -22.2,
-      "changePct": -1.01
+      "price": 2195.34,
+      "change": -4.14,
+      "changePct": -0.19
     }
   ],
   "total": 5941,
-  "up": 803,
-  "down": 37,
-  "flat": 96,
-  "netInflow": 9619585070,
-  "netInflowCount": 936,
+  "up": 1365,
+  "down": 690,
+  "flat": 81,
+  "netInflow": 16490418587,
+  "netInflowCount": 2136,
   "netInflowComplete": false,
-  "limitUpCount": 28,
+  "limitUpCount": 41,
   "downLimitCount": 0,
   "topSector": "电池",
-  "topSectorCount": 5,
+  "topSectorCount": 7,
   "sectorLimitUps": [
     {
       "sector": "电池",
-      "count": 5
+      "count": 7
+    },
+    {
+      "sector": "小金属",
+      "count": 3
     },
     {
       "sector": "房地产开",
+      "count": 2
+    },
+    {
+      "sector": "软件开发",
       "count": 2
     },
     {
@@ -61,6 +69,10 @@
       "count": 2
     },
     {
+      "sector": "装修建材",
+      "count": 2
+    },
+    {
       "sector": "中药Ⅱ",
       "count": 1
     },
@@ -69,15 +81,23 @@
       "count": 1
     },
     {
-      "sector": "软件开发",
-      "count": 1
-    },
-    {
       "sector": "环境治理",
       "count": 1
     },
     {
+      "sector": "汽车零部",
+      "count": 1
+    },
+    {
+      "sector": "光学光电",
+      "count": 1
+    },
+    {
       "sector": "贸易Ⅱ",
+      "count": 1
+    },
+    {
+      "sector": "普钢",
       "count": 1
     },
     {
@@ -93,6 +113,10 @@
       "count": 1
     },
     {
+      "sector": "炼化及贸",
+      "count": 1
+    },
+    {
       "sector": "装修装饰",
       "count": 1
     },
@@ -105,15 +129,19 @@
       "count": 1
     },
     {
-      "sector": "专用设备",
-      "count": 1
-    },
-    {
       "sector": "专业服务",
       "count": 1
     },
     {
       "sector": "综合Ⅱ",
+      "count": 1
+    },
+    {
+      "sector": "专用设备",
+      "count": 1
+    },
+    {
+      "sector": "影视院线",
       "count": 1
     },
     {
@@ -152,6 +180,13 @@
       "changePct": 9.945504188537598
     },
     {
+      "code": "002439",
+      "name": "启明星辰",
+      "boards": 2,
+      "sector": "软件开发",
+      "changePct": 10.020661354064941
+    },
+    {
       "code": "002912",
       "name": "中新赛克",
       "boards": 2,
@@ -171,9 +206,16 @@
       "boards": 2,
       "sector": "环境治理",
       "changePct": 20.007410049438477
+    },
+    {
+      "code": "605255",
+      "name": "天普股份",
+      "boards": 2,
+      "sector": "汽车零部",
+      "changePct": 10
     }
   ],
   "errors": [
-    "breadth: page 14: 502 Bad Gateway"
+    "breadth: page 26: 502 Bad Gateway"
   ]
 }
