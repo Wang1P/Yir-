@@ -1,84 +1,92 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "tradingDate": "2026-12-31",
-  "generatedAt": "2026-12-31T03:48:43.460Z",
+  "generatedAt": "2026-12-31T16:25:55.075Z",
   "source": "GitHub Actions · 东方财富公开接口",
   "dataDate": "2026-12-31",
   "dataScope": "沪深京A股",
   "breadthProvider": "东方财富延迟行情",
   "breadthComplete": false,
-  "breadthCounted": 0,
+  "breadthCounted": 3200,
   "unpriced": 0,
   "indices": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3589.09,
-      "change": 5.52,
-      "changePct": 0.15
+      "price": 3610.97,
+      "change": 27.4,
+      "changePct": 0.76
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10423.7,
-      "change": 99.52,
-      "changePct": 0.96
+      "price": 10497.77,
+      "change": 173.59,
+      "changePct": 1.68
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2205.6,
-      "change": 10.26,
-      "changePct": 0.47
+      "price": 2227.2,
+      "change": 31.86,
+      "changePct": 1.45
     }
   ],
-  "total": 0,
-  "up": 0,
+  "total": 5941,
+  "up": 3200,
   "down": 0,
   "flat": 0,
-  "netInflow": null,
-  "netInflowCount": 0,
-  "netInflowComplete": false,
-  "limitUpCount": 50,
+  "netInflow": 39893338780,
+  "netInflowCount": 3200,
+  "netInflowComplete": true,
+  "limitUpCount": 77,
   "downLimitCount": 0,
   "topSector": "软件开发",
-  "topSectorCount": 13,
+  "topSectorCount": 19,
   "sectorLimitUps": [
     {
       "sector": "软件开发",
-      "count": 13
+      "count": 19
     },
     {
       "sector": "IT服务Ⅱ",
-      "count": 5
+      "count": 11
+    },
+    {
+      "sector": "汽车零部",
+      "count": 6
     },
     {
       "sector": "计算机设",
-      "count": 3
+      "count": 4
+    },
+    {
+      "sector": "工业金属",
+      "count": 4
     },
     {
       "sector": "军工电子",
       "count": 3
     },
     {
-      "sector": "工业金属",
+      "sector": "通信设备",
       "count": 3
     },
     {
-      "sector": "汽车零部",
+      "sector": "通用设备",
       "count": 2
     },
     {
-      "sector": "通信设备",
+      "sector": "化学制品",
+      "count": 2
+    },
+    {
+      "sector": "风电设备",
       "count": 2
     },
     {
       "sector": "消费电子",
       "count": 2
-    },
-    {
-      "sector": "光学光电",
-      "count": 1
     },
     {
       "sector": "小金属",
@@ -101,11 +109,19 @@
       "count": 1
     },
     {
+      "sector": "房地产开",
+      "count": 1
+    },
+    {
       "sector": "环保设备",
       "count": 1
     },
     {
       "sector": "电网设备",
+      "count": 1
+    },
+    {
+      "sector": "照明设备",
       "count": 1
     },
     {
@@ -117,7 +133,11 @@
       "count": 1
     },
     {
-      "sector": "化学制品",
+      "sector": "家居用品",
+      "count": 1
+    },
+    {
+      "sector": "摩托车及",
       "count": 1
     },
     {
@@ -125,11 +145,11 @@
       "count": 1
     },
     {
-      "sector": "一般零售",
+      "sector": "塑料",
       "count": 1
     },
     {
-      "sector": "风电设备",
+      "sector": "一般零售",
       "count": 1
     },
     {
@@ -137,7 +157,7 @@
       "count": 1
     },
     {
-      "sector": "通用设备",
+      "sector": "专用设备",
       "count": 1
     },
     {
@@ -161,11 +181,11 @@
       "changePct": 10.014005661010742
     },
     {
-      "code": "000020",
-      "name": "深华发Ａ",
-      "boards": 2,
-      "sector": "光学光电",
-      "changePct": 10.051814079284668
+      "code": "605255",
+      "name": "天普股份",
+      "boards": 3,
+      "sector": "汽车零部",
+      "changePct": 9.996644973754883
     },
     {
       "code": "001257",
@@ -197,6 +217,6 @@
     }
   ],
   "errors": [
-    "breadth: 502 Bad Gateway"
+    "breadth: page 33: 502 Bad Gateway"
   ]
 }
